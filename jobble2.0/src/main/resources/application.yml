@@ -1,0 +1,19 @@
+#spring:
+#  application:
+#    name: jobble2.0
+#
+#    datasource:
+#      driverClassName: com.mysql.cj.jdbc.Driver
+#      url: jdbc:mysql://localhost:3333/jobble2
+#      username: root
+#      password: root
+#
+#  jpa:
+#    properties:
+#      hibernate:
+#        dialect: org.hibernate.dialect.MySQLDialect
+#        format_sql: true
+#
+#    hibernate:
+#      ddl-auto: update
+#      show-sql: true
